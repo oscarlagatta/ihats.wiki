@@ -1,0 +1,3 @@
+The user login to the application and it's taken to the products page; we want to hold on to the JWT and the user data so we can display information about the user within the app bar of the products page and we want to hold on the JWT in order to authenticate the requests. E.G. when the user checks out the cart full of products we'd like to make sure only authenticated can checkout their own cart, so we use the JSON Web Token to verify the identity of that particular user. 
+
+ 
